@@ -1,0 +1,3 @@
+## Welcome to the go-boilerplate wiki!
+
+Struktur project merupakan bagian penting dalam pengembangan aplikasi. Microservices pun tidak terlepas dari aturan struktur project yang bersih dan teratur _(Clean)_. Meskipun tidak ada standar resmi yang baku yang digunakan untuk bahasa pemrograman Golang, ada banyak pendekatan yang bisa digunakan. Clean Architecture dapat digunakan sebagai pendekatan untuk menyusun struktur direktori untu project yang dibangun dengang bahasa pemrograman Golang.
