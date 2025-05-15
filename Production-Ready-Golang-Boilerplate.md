@@ -10,7 +10,7 @@ Pandangan mengenai menggunakan _Clean Architecture_ atau _Pragmatic_ tidak harus
 
 <center> 
 
-![Clean Code Digram](/assets/clean-arch.png) 
+![Clean Code Digram](https://devblogs.microsoft.com/ise/wp-content/uploads/sites/55/2024/06/clean-arch.png) 
 
 Fig 1. _Clean Architecture concept layer diagram_  Courtesy: Microsoft ([source](https://devblogs.microsoft.com/ise/next-level-clean-architecture-boilerplate/))
 
@@ -22,7 +22,7 @@ Bagi _engineers_, bisnis merupakan dasar dari membangun suatu aplikasi. Membangu
 
 <center> 
 
-![Clean Code Digram](/assets/ddd.png) 
+![Clean Code Digram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*ZdDqEt0TQuVA97FOjEQo9Q.png)
 
 Fig 2. Domain Driven Design Concept. Courtesy: Medium ([source](https://medium.com/raa-labs/part-1-domain-driven-design-like-a-pro-f9e78d081f10))
 
