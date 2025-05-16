@@ -22,8 +22,19 @@ Bagi _engineers_, bisnis merupakan dasar dari membangun suatu aplikasi. Membangu
 
 <center> 
 
-![Clean Code Digram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*ZdDqEt0TQuVA97FOjEQo9Q.png)
+![DDD Digram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*ZdDqEt0TQuVA97FOjEQo9Q.png)
 
 Fig 2. Domain Driven Design Concept. Courtesy: Medium ([source](https://medium.com/raa-labs/part-1-domain-driven-design-like-a-pro-f9e78d081f10))
 
 </center>
+
+Jika dilihat dengan kacamata _engineering_, singkatnya (dan mungkin bisa saja diadopsi lagi poin DDD lainnya) maka kurang lebih akan terlihat seperti berikut.
+
+<center> 
+
+![DDD Digram for Engineering](https://khalilstemmler.com/img/blog/ddd-intro/ddd-diagram.svg)
+
+Fig 2. Domain Driven Design Concept. Courtesy: Medium ([source](https://khalilstemmler.com))
+
+</center>
+
